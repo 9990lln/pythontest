@@ -1,3 +1,17 @@
 print("joepie")
-for i in range(10):
+print(r"""
+      , , , , , , , , ,
+    /             \
+   /               \
+  /                 \
+ /                   \
+(   ~  ~  ~  ~  ~   )
+ \                 /
+  \               /
+   \             /
+    `-._ _ _ _.-'
+     Appeltaart!
+""")
+for i in range(100):
     print("Dikke joepie")
+
